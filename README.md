@@ -8,7 +8,7 @@ Deskripsi Projek :
 Proyek ini bertujuan merancang dan mengonfigurasi jaringan lokal (LAN) menggunakan perangkat MikroTik yang menyatukan beberapa interface ke dalam satu bridge agar perangkat berada dalam satu broadcast domain yang sama, sekaligus mengatur distribusi kecepatan internet (bandwidth) agar penggunaan jaringan adil, stabil, dan tidak didominasi oleh satu klien saja.
 
 Topologi jaringan :
-![Topologi Jaringan MikroTik](topologi.png)
+![Topologi Jaringan MikroTik](Untitled.png)
 
 Tujuan dibuatnya projek ini :
 - Menggabungkan beberapa port Ethernet/WLAN ke dalam satu interface bridge sehingga komunikasi antarperangkat lokal berjalan lancar tanpa banyak subnet terpisah.
