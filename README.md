@@ -6,6 +6,7 @@ Projek Mikrotik mengenai Bridge dan Bandwidth
 
 Deskripsi Projek :
 Proyek ini bertujuan merancang dan mengonfigurasi jaringan lokal (LAN) menggunakan perangkat MikroTik yang menyatukan beberapa interface ke dalam satu bridge agar perangkat berada dalam satu broadcast domain yang sama, sekaligus mengatur distribusi kecepatan internet (bandwidth) agar penggunaan jaringan adil, stabil, dan tidak didominasi oleh satu klien saja.
+
 Topologi jaringan :
 ![Topologi Jaringan MikroTik](topologi.png)
 
